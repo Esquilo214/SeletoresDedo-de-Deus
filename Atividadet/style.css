@@ -1,0 +1,30 @@
+h1{
+    background-color: blue;
+    color: yellow;
+    text-align: center;
+}
+
+.h2in{
+    color: darkorange;
+    text-align: center;
+}
+
+.pzin{
+    color: yellowgreen;
+}
+
+.list li{
+    color: darkblue;
+}
+
+button:hover{
+    scale: 1.2;
+}
+
+h4::before{
+    content: "🐱‍🚀 ";
+}
+
+h1::first-letter{
+    color: saddlebrown;
+}
